@@ -1,0 +1,38 @@
+{
+    "name": "larafony/websocket-react",
+    "description": "ReactPHP WebSocket engine for Larafony Framework",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["larafony", "websocket", "react", "async"],
+    "authors": [
+        {
+            "name": "Larafony Team"
+        }
+    ],
+    "require": {
+        "php": "^8.6",
+        "larafony/core": "^3.0",
+        "react/event-loop": "^1.5",
+        "react/socket": "^1.16"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.4",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Larafony\\WebSocket\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Larafony\\WebSocket\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "analyse": "vendor/bin/phpstan analyse src --level=8"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
